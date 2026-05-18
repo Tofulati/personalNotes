@@ -1,0 +1,9 @@
+{
+  "audio_device_id": 0,
+  "audio_source": "desktop",
+  "whisper_model": "base.en",
+  "ollama_model": "phi3:mini",
+  "ollama_base_url": "http://localhost:11434",
+  "summarization_interval": 30,
+  "web_search_enabled": true
+}

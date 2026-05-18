@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+chromadb
+requests
+python-dotenv
+sqlalchemy
+numpy
+sounddevice
+faster-whisper
+websockets
